@@ -1465,3 +1465,42 @@ html.locked .gate { padding: max(24px, env(safe-area-inset-top)) max(24px, env(s
 @media (prefers-reduced-motion: reduce) {
   .heart-ripple-layer { display: none; }
 }
+
+/* ---- moving space: the drawn sky drifts, near stars float past, a shooting star now and then ---- */
+.sky canvas { animation: sky-drift 24s ease-in-out infinite alternate; }
+@keyframes sky-drift {
+  from { transform: translate(-3%, -2%) scale(1.08) rotate(-1.5deg); }
+  to { transform: translate(3%, 2%) scale(1.18) rotate(1.5deg); }
+}
+.sky::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Ccircle cx='47' cy='634' r='1.1' fill='%23fff' opacity='0.9'/%3E%3Ccircle cx='561' cy='11' r='1.0' fill='%23fff' opacity='0.8'/%3E%3Ccircle cx='522' cy='568' r='1.0' fill='%23ffe9d2' opacity='0.5'/%3E%3Ccircle cx='258' cy='420' r='1.2' fill='%23fff' opacity='0.9'/%3E%3Ccircle cx='206' cy='21' r='1.2' fill='%23fff' opacity='0.6'/%3E%3Ccircle cx='45' cy='420' r='0.9' fill='%23fff' opacity='0.6'/%3E%3Ccircle cx='663' cy='542' r='1.1' fill='%23ffe9d2' opacity='0.4'/%3E%3Ccircle cx='407' cy='650' r='1.3' fill='%23fff' opacity='0.5'/%3E%3Ccircle cx='447' cy='130' r='0.8' fill='%23fff' opacity='0.5'/%3E%3Ccircle cx='217' cy='221' r='1.1' fill='%23fff' opacity='0.6'/%3E%3Ccircle cx='556' cy='36' r='0.8' fill='%23ffe9d2' opacity='0.5'/%3E%3Ccircle cx='29' cy='407' r='1.1' fill='%23fff' opacity='0.4'/%3E%3Ccircle cx='404' cy='150' r='1.2' fill='%23ffe9d2' opacity='0.5'/%3E%3Ccircle cx='302' cy='192' r='1.0' fill='%23ffe9d2' opacity='0.7'/%3E%3Ccircle cx='675' cy='349' r='0.9' fill='%23fff' opacity='0.9'/%3E%3Ccircle cx='148' cy='101' r='1.0' fill='%23fff' opacity='0.6'/%3E%3Ccircle cx='653' cy='140' r='0.7' fill='%23fff' opacity='0.5'/%3E%3Ccircle cx='646' cy='521' r='1.2' fill='%23ffe9d2' opacity='0.5'/%3E%3Ccircle cx='389' cy='236' r='1.1' fill='%23fff' opacity='0.6'/%3E%3Ccircle cx='231' cy='274' r='1.2' fill='%23fff' opacity='0.8'/%3E%3Ccircle cx='608' cy='32' r='1.2' fill='%23fff' opacity='1.0'/%3E%3Ccircle cx='286' cy='67' r='1.0' fill='%23fff' opacity='0.4'/%3E%3Ccircle cx='71' cy='176' r='1.3' fill='%23ffe9d2' opacity='0.5'/%3E%3Ccircle cx='690' cy='285' r='0.8' fill='%23ffe9d2' opacity='1.0'/%3E%3Ccircle cx='22' cy='239' r='1.0' fill='%23cdd8ff' opacity='0.8'/%3E%3Ccircle cx='16' cy='558' r='1.1' fill='%23fff' opacity='0.7'/%3E%3Ccircle cx='79' cy='288' r='0.8' fill='%23fff' opacity='0.5'/%3E%3Ccircle cx='43' cy='247' r='1.1' fill='%23ffe9d2' opacity='0.6'/%3E%3Ccircle cx='109' cy='93' r='0.7' fill='%23fff' opacity='1.0'/%3E%3Ccircle cx='342' cy='125' r='0.7' fill='%23ffe9d2' opacity='1.0'/%3E%3Ccircle cx='412' cy='521' r='1.1' fill='%23fff' opacity='0.9'/%3E%3Ccircle cx='243' cy='32' r='0.8' fill='%23fff' opacity='0.6'/%3E%3Ccircle cx='427' cy='430' r='1.0' fill='%23ffe9d2' opacity='0.9'/%3E%3Ccircle cx='55' cy='542' r='1.3' fill='%23fff' opacity='0.4'/%3E%3Ccircle cx='548' cy='6' r='0.7' fill='%23fff' opacity='1.0'/%3E%3Ccircle cx='432' cy='339' r='1.3' fill='%23cdd8ff' opacity='0.8'/%3E%3Ccircle cx='265' cy='86' r='0.7' fill='%23ffe9d2' opacity='0.8'/%3E%3Ccircle cx='80' cy='643' r='1.0' fill='%23cdd8ff' opacity='1.0'/%3E%3Ccircle cx='615' cy='35' r='1.1' fill='%23cdd8ff' opacity='0.6'/%3E%3Ccircle cx='370' cy='51' r='1.3' fill='%23fff' opacity='1.0'/%3E%3Ccircle cx='278' cy='23' r='0.9' fill='%23cdd8ff' opacity='0.7'/%3E%3Ccircle cx='365' cy='198' r='1.3' fill='%23ffe9d2' opacity='0.4'/%3E%3Ccircle cx='419' cy='598' r='0.9' fill='%23ffe9d2' opacity='0.5'/%3E%3Ccircle cx='245' cy='644' r='0.6' fill='%23fff' opacity='0.6'/%3E%3Ccircle cx='396' cy='204' r='0.7' fill='%23fff' opacity='1.0'/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1100' height='1100'%3E%3Ccircle cx='388' cy='946' r='1.8' fill='%23cdd8ff' opacity='1.0'/%3E%3Ccircle cx='535' cy='683' r='1.3' fill='%23fff' opacity='0.7'/%3E%3Ccircle cx='171' cy='307' r='1.4' fill='%23ffe9d2' opacity='0.9'/%3E%3Ccircle cx='1043' cy='523' r='1.3' fill='%23cdd8ff' opacity='0.7'/%3E%3Ccircle cx='648' cy='862' r='1.5' fill='%23cdd8ff' opacity='0.9'/%3E%3Ccircle cx='18' cy='261' r='1.3' fill='%23fff' opacity='0.9'/%3E%3Ccircle cx='436' cy='350' r='1.7' fill='%23cdd8ff' opacity='0.4'/%3E%3Ccircle cx='377' cy='697' r='2.0' fill='%23cdd8ff' opacity='0.9'/%3E%3Ccircle cx='981' cy='581' r='1.5' fill='%23cdd8ff' opacity='0.7'/%3E%3Ccircle cx='944' cy='417' r='2.1' fill='%23cdd8ff' opacity='0.8'/%3E%3Ccircle cx='1051' cy='777' r='1.2' fill='%23fff' opacity='0.8'/%3E%3Ccircle cx='531' cy='1085' r='1.5' fill='%23cdd8ff' opacity='1.0'/%3E%3Ccircle cx='915' cy='551' r='1.2' fill='%23fff' opacity='0.9'/%3E%3Ccircle cx='15' cy='250' r='1.5' fill='%23fff' opacity='0.8'/%3E%3Ccircle cx='740' cy='21' r='1.4' fill='%23fff' opacity='1.0'/%3E%3Ccircle cx='733' cy='286' r='1.3' fill='%23cdd8ff' opacity='0.4'/%3E%3Ccircle cx='544' cy='759' r='2.0' fill='%23fff' opacity='0.9'/%3E%3Ccircle cx='284' cy='294' r='2.0' fill='%23cdd8ff' opacity='1.0'/%3E%3Ccircle cx='256' cy='18' r='1.6' fill='%23cdd8ff' opacity='0.8'/%3E%3Ccircle cx='7' cy='611' r='1.8' fill='%23fff' opacity='0.8'/%3E%3Ccircle cx='548' cy='146' r='1.6' fill='%23ffe9d2' opacity='0.7'/%3E%3Ccircle cx='420' cy='328' r='2.1' fill='%23fff' opacity='0.9'/%3E%3C/svg%3E");
+  animation: star-travel 40s linear infinite;
+}
+/* each layer moves by whole tiles, so the loop has no jump */
+@keyframes star-travel {
+  to { background-position: -700px 700px, -1100px 1100px; }
+}
+.sky::after {
+  content: "";
+  position: absolute;
+  top: 8%;
+  left: 78%;
+  width: 130px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #fff, rgba(255, 255, 255, 0));
+  opacity: 0;
+  transform: rotate(-32deg);
+  animation: shooting-star 7s ease-in infinite;
+}
+@keyframes shooting-star {
+  0%, 78% { opacity: 0; translate: 0 0; }
+  82% { opacity: 0.9; }
+  94%, 100% { opacity: 0; translate: -46vw 34vh; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sky canvas, .sky::before, .sky::after { animation: none; }
+}
