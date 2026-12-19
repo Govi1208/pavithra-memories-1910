@@ -712,7 +712,7 @@ html.locked .gate {
 }
 
 /* until it is unlocked the page is only a backdrop: nothing visible, nothing clickable, no loader yet */
-html.locked body > :not(.sky):not(.gate):not(script) {
+html.locked body > :not(.sky):not(.gate):not(.heart-ripple-layer):not(script) {
   visibility: hidden;
 }
 
